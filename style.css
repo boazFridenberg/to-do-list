@@ -1,0 +1,178 @@
+body {
+  font-family: Arial;
+  background: #ada7a7;
+  text-align: center;
+  padding: 30px;
+}
+
+.container {
+  background: rgb(255, 255, 255);
+  padding: 70px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+#task-input {
+  padding: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+  padding: 8px;
+  margin: 5px 0;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: rgb(18, 109, 0);
+  background-color: #ffffff;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid #ccc;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li button {
+  margin-left: 6px;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+}
+
+li button.edit-btn {
+  background-color: #4CAF50; /* ירוק */
+}
+
+li button.delete-btn {
+  background-color: #f44336; /* אדום */
+}
+
+li input[type="text"] {
+  flex: 1;
+  margin-right: 10px;
+  padding: 6px;
+}
+.edit-btn {
+  border: none;
+  border-radius: 50%;
+  padding: 6px 10px;
+  margin-left: 10px;
+  background-color: #2196F3;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.edit-btn:hover {
+  background-color: #0b7dda;
+}
+
+.delete-btn {
+  border: none;
+  border-radius: 50%;
+  padding: 6px 10px;
+  margin-left: 10px;
+  background-color: #f44336;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #c62828;
+}
+
+.blurred {
+  opacity: 0.4;
+  pointer-events: none;
+}
+.task-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.button-container {
+  display: flex;
+  gap: 10px;
+}
+
+li {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  direction: rtl; /* מאפשר טקסט מימין וכפתורים משמאל */
+}
+
+.task-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.button-container {
+  display: flex;
+  gap: 10px;
+  min-width: 80px; /* מונע זיגזוג */
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 8px;
+  border-radius: 50%;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.edit-btn {
+  background-color: #4caf50;
+}
+
+.delete-btn {
+  background-color: #f44336;
+}
+
+.blurred {
+  opacity: 0.3;
+  pointer-events: none;
+}
